@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teerio | Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 text-gray-800">
+  <nav class="navbar">
+    <h1 class="logo">Teerio</h1>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="Cart.html">Cart</a></li>
+      <li><a href="checkout.html">Checkout</a></li>
+    </ul>
+    <a href="cart.html" class="cart-icon relative">
+      🛒
+      <span id="cart-count" class="cart-count">0</span>
+    </a>
+  </nav>
+    <!-- hero section -->
+    <section class="hero-section">
+        <div class="details">
+            <h1>Wear Your Vibes</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Voluptatibus nam accusantium </p>
+            <button>SHOP NOW</button>
+        </div>
+     </section>
+
+  <section class="filter-section">
+    <label for="priceRange">Filter by Price (max): 
+      <span id="priceValue" class="price-value">1000</span>
+    </label>
+    <input type="range" id="priceRange" min="0" max="1000" value="1000" class="w-full accent-red-500">
+  </section>
+
+  <!-- Products -->
+  <section id="product-list" class="product-grid">
+    <!-- Products load here -->
+  </section>
+
+  <!-- Footer Section -->
+   <div class="footer">
+        <h2>&copy; All Rights Reserved.</h2>
+   </div>
+
+
+
+  <script src="index.js"></script>
+</body>
+</html>

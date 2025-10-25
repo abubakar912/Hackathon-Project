@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teerio | Checkout</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class="bg-gray-100 text-gray-800">
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h1 class="logo">Teerio</h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cart.html">Cart</a></li>
+      <li><a href="checkout.html" class="active">Checkout</a></li>
+    </ul>
+  </nav>
+
+  <section class="greeting">
+    <h1>Welcome to Checkout</h1>
+  </section>
+
+  <section class="checkout-section">
+    <!-- Summary -->
+    <div class="bg-white p-4 rounded-lg shadow">
+      <h3 class="font-bold text-lg mb-4">Order Summary</h3>
+      <ul id="order-summary" class="space-y-2"></ul>
+      <p class="mt-4 text-xl font-bold">Total: $<span id="order-total">0</span></p>
+    </div>
+
+    <!-- Form -->
+    <form id="checkout-form" class="bg-white p-4 rounded-lg shadow flex flex-col gap-3">
+      <h3 class="font-bold text-lg mb-2">Customer Details</h3>
+      <input type="text" id="name" placeholder="Full Name" required class="input-field">
+      <input type="email" id="email" placeholder="Email" required class="input-field">
+      <textarea id="address" placeholder="Address" required class="input-field"></textarea>
+      <select id="payment" required class="input-field">
+        <option value="">Select Payment Method</option>
+        <option value="COD">Cash on Delivery</option>
+        <option value="Card">Credit/Debit Card</option>
+      </select>
+      <button type="submit" class="btn-primary">Place Order</button>
+    </form>
+  </section>
+
+  <script src="checkout.js"></script>
+</body>
+</html>

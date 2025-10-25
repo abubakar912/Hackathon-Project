@@ -1,0 +1,356 @@
+/* === General Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+/* === Navbar === */
+.navbar {
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: black;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #043915;
+}
+
+.nav-links a.active {
+  color: #043915;
+  font-weight: 600;
+}
+
+.cart-icon {
+  font-size: 1.6rem;
+  position: relative;
+  color: #043915;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: #043915;
+  color: #fff;
+  font-size: 11px;
+  padding: 2px 5px;
+  border-radius: 50%;
+}
+
+/* === Filter Section === */
+.filter-section {
+  background: #fff;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.filter-section label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 10px;
+  color: black;
+}
+
+
+.price-value {
+  color: #043915;
+  font-weight: 600;
+}
+
+.footer{
+    width: 100%;
+    height: 7vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer h2{
+    color: white;
+}
+
+.hero-section{
+    width: 100%;
+    height: 100vh;
+    /* border: 2px solid red; */
+    background: url('./image.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+}
+
+.details{
+    margin-left: 50px;
+}
+
+.details h1{
+    font-size: 40px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 800;
+    color: white;
+}
+.details p{
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    color: white;
+}
+
+.details button{
+    background-color: white;
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 30px;
+    color: #04180a;
+    transition: all ease 0.3s;
+}
+
+.details button:hover{
+    background-color: #04180a;
+    color: white;
+}
+
+
+/* === Product Grid === */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.product-card {
+  background: #04180a;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+  height: 150px;
+  width: 100%;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.product-card h2 {
+  font-size: 14px;
+  margin-bottom: 8px;
+  height: 40px;
+  overflow: hidden;
+  color: white;
+}
+
+.product-card p {
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.btn-primary {
+  background-color: #ffffff !important;   
+  color: #043915 !important;              
+  padding: 8px 12px;
+  border: 2px solid #ffffff;   
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #043915;   
+  color: #ffffff;              
+  border-color: #043915;       
+}
+
+/* === Cart Page === */
+.cart-section {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #04180a;
+  border-radius: 20px;
+}
+
+.cart-item {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.cart-item img {
+  height: 80px;
+  width: 80px;
+  object-fit: contain;
+}
+
+.cart-item h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: black;
+}
+#total-price{
+  color: white;
+}
+
+.cart-item p {
+  color: #04180a;
+  font-weight: 600;
+}
+
+.cart-item button {
+  background: #f1f5f9;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cart-item button:hover {
+  background: #c6cace;
+}
+
+.cart-item button.delete {
+    width: 60px;
+    height: 30px;
+  background: #ef4444;
+  color: #fff;
+}
+
+.cart-item button.delete:hover {
+  background: #dc2626;
+}
+
+/* === Checkout Page === */
+.checkout-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.checkout-section .bg-white {
+  background: #04180a;
+  border-radius: 10px;
+  padding: 20px;
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-field:focus {
+  border-color: #2563eb;
+}
+
+textarea.input-field {
+  resize: none;
+  height: 100px;
+}
+
+select.input-field {
+  background-color: #fff;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #1e40af;
+}
+
+.greeting{
+    width: 100%;
+    height: 10vh;
+    /* border: 2px solid red; */
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: #04180a; */
+}
+.greeting h1{
+    font-family: "Poppins", sans-serif;
+    font-size: 35px;
+    color: #04180a;
+    font-weight: 700;
+}
+
+/* === Responsive === */
+@media (max-width: 600px) {
+  .nav-links {
+    gap: 10px;
+  }
+  .logo {
+    font-size: 1.5rem;
+  }
+}
